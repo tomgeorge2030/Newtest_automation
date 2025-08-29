@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="92.756" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-08-29T09:53:00.782945165Z">
+<testcase classname="User Login" name="To verify Add Employees one by one" time="92.566">
+<system-out><![CDATA[
+When User enters valid email address........................................passed
+And Enter valid password....................................................passed
+And Clicks on Sign in button................................................passed
+And User mouse hovers over PIM and clicks on it.............................passed
+And User Onclicks Add button................................................passed
+And User Add Employee.......................................................passed
+And User mouse hovers over PIM and clicks on it.............................passed
+And User Onclicks Add button................................................passed
+And User Add Employee.......................................................passed
+And User mouse hovers over PIM and clicks on it.............................passed
+And User Onclicks Add button................................................passed
+And User Add Employee.......................................................passed
+And User mouse hovers over PIM and clicks on it.............................passed
+And User scroll down and verify the added employees.........................passed
+Then Successfully added three employees.....................................passed
+]]></system-out>
+</testcase>
+</testsuite>

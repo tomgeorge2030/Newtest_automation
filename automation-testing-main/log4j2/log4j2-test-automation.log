@@ -1,0 +1,230 @@
+[INFO ] 2025-08-29 13:01:20.977 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 13:01:21.945 [main] Testhooks - Browser launched successfully
+[INFO ] 2025-08-29 13:01:27.295 [main] Testhooks - Navigated to URL
+[INFO ] 2025-08-29 13:01:27.296 [main] Testhooks - Page is zoomed out
+[INFO ] 2025-08-29 13:01:28.455 [main] Signinpage - User enters valid email address
+[INFO ] 2025-08-29 13:01:28.657 [main] Testhooks - Passed scenario screenshot captured: Login with valid credentials
+[INFO ] 2025-08-29 13:01:28.750 [main] Signinpage - User enters valid password
+[INFO ] 2025-08-29 13:01:28.927 [main] Testhooks - Passed scenario screenshot captured: Login with valid credentials
+[INFO ] 2025-08-29 13:01:29.034 [main] Signinpage - User clicks on signin button
+[INFO ] 2025-08-29 13:01:30.328 [main] Testhooks - Passed scenario screenshot captured: Login with valid credentials
+[INFO ] 2025-08-29 13:01:30.684 [main] Signinpage - user got signed in successfully
+[INFO ] 2025-08-29 13:01:30.914 [main] Testhooks - Passed scenario screenshot captured: Login with valid credentials
+[INFO ] 2025-08-29 13:01:49.695 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 13:01:50.597 [main] Testhooks - Browser launched successfully
+[INFO ] 2025-08-29 13:01:55.884 [main] Testhooks - Navigated to URL
+[INFO ] 2025-08-29 13:01:55.884 [main] Testhooks - Page is zoomed out
+[INFO ] 2025-08-29 13:01:57.022 [main] Signinpage - User enters valid email address
+[INFO ] 2025-08-29 13:01:57.190 [main] Testhooks - Passed scenario screenshot captured: Login with valid credentials
+[INFO ] 2025-08-29 13:01:57.284 [main] Signinpage - User enters valid password
+[INFO ] 2025-08-29 13:01:57.429 [main] Testhooks - Passed scenario screenshot captured: Login with valid credentials
+[INFO ] 2025-08-29 13:01:59.370 [main] Signinpage - User clicks on signin button
+[INFO ] 2025-08-29 13:01:59.562 [main] Testhooks - Passed scenario screenshot captured: Login with valid credentials
+[INFO ] 2025-08-29 13:01:59.822 [main] Signinpage - user got signed in successfully
+[INFO ] 2025-08-29 13:01:59.981 [main] Testhooks - Passed scenario screenshot captured: Login with valid credentials
+[INFO ] 2025-08-29 13:01:59.996 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 13:02:00.665 [main] Testhooks - Browser launched successfully
+[INFO ] 2025-08-29 13:02:05.165 [main] Testhooks - Navigated to URL
+[INFO ] 2025-08-29 13:02:05.165 [main] Testhooks - Page is zoomed out
+[INFO ] 2025-08-29 13:02:06.437 [main] Testhooks - Passed scenario screenshot captured: Login with invalid credentials
+[INFO ] 2025-08-29 13:02:06.661 [main] Testhooks - Passed scenario screenshot captured: Login with invalid credentials
+[INFO ] 2025-08-29 13:02:06.778 [main] Signinpage - User clicks on signin button
+[INFO ] 2025-08-29 13:02:07.583 [main] Testhooks - Passed scenario screenshot captured: Login with invalid credentials
+[INFO ] 2025-08-29 13:02:07.999 [main] Signinpage - User got an invalid username and password error message
+[INFO ] 2025-08-29 13:02:08.164 [main] Testhooks - Passed scenario screenshot captured: Login with invalid credentials
+[INFO ] 2025-08-29 13:02:08.171 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 13:02:08.718 [main] Testhooks - Browser launched successfully
+[INFO ] 2025-08-29 13:02:11.884 [main] Testhooks - Navigated to URL
+[INFO ] 2025-08-29 13:02:11.884 [main] Testhooks - Page is zoomed out
+[INFO ] 2025-08-29 13:02:13.001 [main] Signinpage - User enters valid email address
+[INFO ] 2025-08-29 13:02:13.156 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password
+[INFO ] 2025-08-29 13:02:13.381 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password
+[INFO ] 2025-08-29 13:02:13.492 [main] Signinpage - User clicks on signin button
+[INFO ] 2025-08-29 13:02:14.680 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password
+[INFO ] 2025-08-29 13:02:14.956 [main] Signinpage - User got an invalid username and password error message
+[INFO ] 2025-08-29 13:02:15.081 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password
+[INFO ] 2025-08-29 13:02:15.086 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 13:02:15.641 [main] Testhooks - Browser launched successfully
+[INFO ] 2025-08-29 13:02:19.307 [main] Testhooks - Navigated to URL
+[INFO ] 2025-08-29 13:02:19.307 [main] Testhooks - Page is zoomed out
+[INFO ] 2025-08-29 13:02:22.126 [main] Testhooks - Passed scenario screenshot captured: Login with invalid email address and valid password
+[INFO ] 2025-08-29 13:02:22.225 [main] Signinpage - User enters valid password
+[INFO ] 2025-08-29 13:02:22.467 [main] Testhooks - Passed scenario screenshot captured: Login with invalid email address and valid password
+[INFO ] 2025-08-29 13:02:23.407 [main] Signinpage - User clicks on signin button
+[INFO ] 2025-08-29 13:02:23.557 [main] Testhooks - Passed scenario screenshot captured: Login with invalid email address and valid password
+[INFO ] 2025-08-29 13:02:23.791 [main] Signinpage - User got an invalid username and password error message
+[INFO ] 2025-08-29 13:02:23.963 [main] Testhooks - Passed scenario screenshot captured: Login with invalid email address and valid password
+[INFO ] 2025-08-29 13:02:23.968 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 13:02:24.564 [main] Testhooks - Browser launched successfully
+[INFO ] 2025-08-29 13:02:31.289 [main] Testhooks - Navigated to URL
+[INFO ] 2025-08-29 13:02:31.289 [main] Testhooks - Page is zoomed out
+[INFO ] 2025-08-29 13:02:32.404 [main] Signinpage - User enters valid email address
+[INFO ] 2025-08-29 13:02:32.556 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password without special character
+[INFO ] 2025-08-29 13:02:32.774 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password without special character
+[INFO ] 2025-08-29 13:02:32.876 [main] Signinpage - User clicks on signin button
+[INFO ] 2025-08-29 13:02:34.153 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password without special character
+[INFO ] 2025-08-29 13:02:34.380 [main] Signinpage - User got an invalid username and password error message
+[INFO ] 2025-08-29 13:02:34.504 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password without special character
+[INFO ] 2025-08-29 13:02:34.510 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 13:02:35.046 [main] Testhooks - Browser launched successfully
+[INFO ] 2025-08-29 13:02:39.274 [main] Testhooks - Navigated to URL
+[INFO ] 2025-08-29 13:02:39.274 [main] Testhooks - Page is zoomed out
+[INFO ] 2025-08-29 13:02:40.371 [main] Signinpage - User enters valid email address
+[INFO ] 2025-08-29 13:02:40.532 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password without special character
+[INFO ] 2025-08-29 13:02:40.798 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password without special character
+[INFO ] 2025-08-29 13:02:40.903 [main] Signinpage - User clicks on signin button
+[INFO ] 2025-08-29 13:02:42.373 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password without special character
+[INFO ] 2025-08-29 13:02:42.651 [main] Signinpage - User got an invalid username and password error message
+[INFO ] 2025-08-29 13:02:42.827 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password without special character
+[INFO ] 2025-08-29 13:02:42.832 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 13:02:43.443 [main] Testhooks - Browser launched successfully
+[INFO ] 2025-08-29 13:02:51.576 [main] Testhooks - Navigated to URL
+[INFO ] 2025-08-29 13:02:51.576 [main] Testhooks - Page is zoomed out
+[INFO ] 2025-08-29 13:02:53.016 [main] Signinpage - User enters valid email address
+[INFO ] 2025-08-29 13:02:53.178 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password with short character
+[INFO ] 2025-08-29 13:02:53.449 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password with short character
+[INFO ] 2025-08-29 13:02:54.678 [main] Signinpage - User clicks on signin button
+[INFO ] 2025-08-29 13:02:54.825 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password with short character
+[INFO ] 2025-08-29 13:02:55.080 [main] Signinpage - User got an invalid username and password error message
+[INFO ] 2025-08-29 13:02:55.260 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password with short character
+[INFO ] 2025-08-29 13:02:55.268 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 13:02:55.827 [main] Testhooks - Browser launched successfully
+[INFO ] 2025-08-29 13:02:59.045 [main] Testhooks - Navigated to URL
+[INFO ] 2025-08-29 13:02:59.046 [main] Testhooks - Page is zoomed out
+[INFO ] 2025-08-29 13:03:00.301 [main] Testhooks - Passed scenario screenshot captured: Login without email address and password
+[INFO ] 2025-08-29 13:03:00.504 [main] Testhooks - Passed scenario screenshot captured: Login without email address and password
+[INFO ] 2025-08-29 13:03:00.620 [main] Signinpage - User clicks on signin button
+[INFO ] 2025-08-29 13:03:00.790 [main] Testhooks - Passed scenario screenshot captured: Login without email address and password
+[INFO ] 2025-08-29 13:03:00.828 [main] Signinpage - User has got the emailphoneNo_required_error
+[INFO ] 2025-08-29 13:03:00.987 [main] Testhooks - Passed scenario screenshot captured: Login without email address and password
+[INFO ] 2025-08-29 15:10:51.541 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 15:18:16.764 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 15:18:17.706 [main] Testhooks - Browser launched successfully
+[INFO ] 2025-08-29 15:18:25.563 [main] Testhooks - Navigated to URL
+[INFO ] 2025-08-29 15:18:25.563 [main] Testhooks - Page is zoomed out
+[INFO ] 2025-08-29 15:18:26.994 [main] Signinpage - User enters valid email address
+[INFO ] 2025-08-29 15:18:27.187 [main] Testhooks - Passed scenario screenshot captured: Login with valid credentials
+[INFO ] 2025-08-29 15:18:27.286 [main] Signinpage - User enters valid password
+[INFO ] 2025-08-29 15:18:27.422 [main] Testhooks - Passed scenario screenshot captured: Login with valid credentials
+[INFO ] 2025-08-29 15:18:27.534 [main] Signinpage - User clicks on signin button
+[INFO ] 2025-08-29 15:18:34.410 [main] Testhooks - Passed scenario screenshot captured: Login with valid credentials
+[INFO ] 2025-08-29 15:18:34.872 [main] Signinpage - user got signed in successfully
+[INFO ] 2025-08-29 15:18:35.090 [main] Testhooks - Passed scenario screenshot captured: Login with valid credentials
+[INFO ] 2025-08-29 15:18:35.172 [main] Testhooks - Browser got closed
+[INFO ] 2025-08-29 15:18:35.188 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 15:18:35.815 [main] Testhooks - Browser launched successfully
+[INFO ] 2025-08-29 15:18:43.082 [main] Testhooks - Navigated to URL
+[INFO ] 2025-08-29 15:18:43.082 [main] Testhooks - Page is zoomed out
+[INFO ] 2025-08-29 15:18:44.327 [main] Testhooks - Passed scenario screenshot captured: Login with invalid credentials
+[INFO ] 2025-08-29 15:18:44.595 [main] Testhooks - Passed scenario screenshot captured: Login with invalid credentials
+[INFO ] 2025-08-29 15:18:46.839 [main] Signinpage - User clicks on signin button
+[INFO ] 2025-08-29 15:18:46.994 [main] Testhooks - Passed scenario screenshot captured: Login with invalid credentials
+[INFO ] 2025-08-29 15:18:50.644 [main] Signinpage - User got an invalid username and password error message
+[INFO ] 2025-08-29 15:18:50.768 [main] Testhooks - Passed scenario screenshot captured: Login with invalid credentials
+[INFO ] 2025-08-29 15:18:50.842 [main] Testhooks - Browser got closed
+[INFO ] 2025-08-29 15:18:50.851 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 15:18:51.500 [main] Testhooks - Browser launched successfully
+[INFO ] 2025-08-29 15:19:00.169 [main] Testhooks - Navigated to URL
+[INFO ] 2025-08-29 15:19:00.170 [main] Testhooks - Page is zoomed out
+[INFO ] 2025-08-29 15:19:01.286 [main] Signinpage - User enters valid email address
+[INFO ] 2025-08-29 15:19:01.454 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password
+[INFO ] 2025-08-29 15:19:01.722 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password
+[INFO ] 2025-08-29 15:19:03.666 [main] Signinpage - User clicks on signin button
+[INFO ] 2025-08-29 15:19:03.829 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password
+[INFO ] 2025-08-29 15:19:04.101 [main] Signinpage - User got an invalid username and password error message
+[INFO ] 2025-08-29 15:19:04.265 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password
+[INFO ] 2025-08-29 15:19:04.336 [main] Testhooks - Browser got closed
+[INFO ] 2025-08-29 15:19:04.343 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 15:19:04.939 [main] Testhooks - Browser launched successfully
+[INFO ] 2025-08-29 15:19:12.133 [main] Testhooks - Navigated to URL
+[INFO ] 2025-08-29 15:19:12.133 [main] Testhooks - Page is zoomed out
+[INFO ] 2025-08-29 15:19:14.378 [main] Testhooks - Passed scenario screenshot captured: Login with invalid email address and valid password
+[INFO ] 2025-08-29 15:19:14.479 [main] Signinpage - User enters valid password
+[INFO ] 2025-08-29 15:19:14.656 [main] Testhooks - Passed scenario screenshot captured: Login with invalid email address and valid password
+[INFO ] 2025-08-29 15:19:15.845 [main] Signinpage - User clicks on signin button
+[INFO ] 2025-08-29 15:19:16.031 [main] Testhooks - Passed scenario screenshot captured: Login with invalid email address and valid password
+[INFO ] 2025-08-29 15:19:17.841 [main] Signinpage - User got an invalid username and password error message
+[INFO ] 2025-08-29 15:19:18.013 [main] Testhooks - Passed scenario screenshot captured: Login with invalid email address and valid password
+[INFO ] 2025-08-29 15:19:18.085 [main] Testhooks - Browser got closed
+[INFO ] 2025-08-29 15:19:18.091 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 15:19:18.673 [main] Testhooks - Browser launched successfully
+[INFO ] 2025-08-29 15:19:25.002 [main] Testhooks - Navigated to URL
+[INFO ] 2025-08-29 15:19:25.003 [main] Testhooks - Page is zoomed out
+[INFO ] 2025-08-29 15:19:26.367 [main] Signinpage - User enters valid email address
+[INFO ] 2025-08-29 15:19:26.507 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password without special character
+[INFO ] 2025-08-29 15:19:26.766 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password without special character
+[INFO ] 2025-08-29 15:19:26.871 [main] Signinpage - User clicks on signin button
+[INFO ] 2025-08-29 15:19:28.210 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password without special character
+[INFO ] 2025-08-29 15:19:28.465 [main] Signinpage - User got an invalid username and password error message
+[INFO ] 2025-08-29 15:19:28.634 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password without special character
+[INFO ] 2025-08-29 15:19:28.704 [main] Testhooks - Browser got closed
+[INFO ] 2025-08-29 15:19:28.714 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 15:19:29.276 [main] Testhooks - Browser launched successfully
+[INFO ] 2025-08-29 15:19:37.784 [main] Testhooks - Navigated to URL
+[INFO ] 2025-08-29 15:19:37.784 [main] Testhooks - Page is zoomed out
+[INFO ] 2025-08-29 15:19:40.402 [main] Signinpage - User enters valid email address
+[INFO ] 2025-08-29 15:19:40.544 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password without special character
+[INFO ] 2025-08-29 15:19:40.785 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password without special character
+[INFO ] 2025-08-29 15:19:40.888 [main] Signinpage - User clicks on signin button
+[INFO ] 2025-08-29 15:19:47.576 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password without special character
+[INFO ] 2025-08-29 15:19:48.222 [main] Signinpage - User got an invalid username and password error message
+[INFO ] 2025-08-29 15:19:48.377 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password without special character
+[INFO ] 2025-08-29 15:19:48.450 [main] Testhooks - Browser got closed
+[INFO ] 2025-08-29 15:19:48.456 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 15:19:49.033 [main] Testhooks - Browser launched successfully
+[INFO ] 2025-08-29 15:19:54.055 [main] Testhooks - Navigated to URL
+[INFO ] 2025-08-29 15:19:54.055 [main] Testhooks - Page is zoomed out
+[INFO ] 2025-08-29 15:19:55.294 [main] Signinpage - User enters valid email address
+[INFO ] 2025-08-29 15:19:55.434 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password with short character
+[INFO ] 2025-08-29 15:19:55.678 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password with short character
+[INFO ] 2025-08-29 15:19:58.840 [main] Signinpage - User clicks on signin button
+[INFO ] 2025-08-29 15:19:59.019 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password with short character
+[INFO ] 2025-08-29 15:19:59.312 [main] Signinpage - User got an invalid username and password error message
+[INFO ] 2025-08-29 15:19:59.484 [main] Testhooks - Passed scenario screenshot captured: Login with valid email address and invalid password with short character
+[INFO ] 2025-08-29 15:19:59.557 [main] Testhooks - Browser got closed
+[INFO ] 2025-08-29 15:19:59.564 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 15:20:00.143 [main] Testhooks - Browser launched successfully
+[INFO ] 2025-08-29 15:20:08.824 [main] Testhooks - Navigated to URL
+[INFO ] 2025-08-29 15:20:08.824 [main] Testhooks - Page is zoomed out
+[INFO ] 2025-08-29 15:20:10.627 [main] Testhooks - Passed scenario screenshot captured: Login without email address and password
+[INFO ] 2025-08-29 15:20:10.902 [main] Testhooks - Passed scenario screenshot captured: Login without email address and password
+[INFO ] 2025-08-29 15:20:11.003 [main] Signinpage - User clicks on signin button
+[INFO ] 2025-08-29 15:20:11.155 [main] Testhooks - Passed scenario screenshot captured: Login without email address and password
+[INFO ] 2025-08-29 15:20:11.196 [main] Signinpage - User has got the emailphoneNo_required_error
+[INFO ] 2025-08-29 15:20:11.359 [main] Testhooks - Passed scenario screenshot captured: Login without email address and password
+[INFO ] 2025-08-29 15:20:11.443 [main] Testhooks - Browser got closed
+[INFO ] 2025-08-29 15:21:59.341 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 15:22:00.276 [main] Testhooks - Browser launched successfully
+[INFO ] 2025-08-29 15:22:08.877 [main] Testhooks - Navigated to URL
+[INFO ] 2025-08-29 15:22:08.877 [main] Testhooks - Page is zoomed out
+[INFO ] 2025-08-29 15:22:10.452 [main] Signinpage - User enters valid email address
+[INFO ] 2025-08-29 15:22:10.603 [main] Testhooks - Passed scenario screenshot captured: To verify Navigate to the PIM module
+[INFO ] 2025-08-29 15:22:10.704 [main] Signinpage - User enters valid password
+[INFO ] 2025-08-29 15:22:10.841 [main] Testhooks - Passed scenario screenshot captured: To verify Navigate to the PIM module
+[INFO ] 2025-08-29 15:22:10.948 [main] Signinpage - User clicks on signin button
+[INFO ] 2025-08-29 15:22:12.389 [main] Testhooks - Passed scenario screenshot captured: To verify Navigate to the PIM module
+[INFO ] 2025-08-29 15:22:18.880 [main] Testhooks - Passed scenario screenshot captured: To verify Navigate to the PIM module
+[INFO ] 2025-08-29 15:22:18.961 [main] Testhooks - Browser got closed
+[INFO ] 2025-08-29 15:23:01.402 [main] Testhooks - Execution Started
+[INFO ] 2025-08-29 15:23:02.357 [main] Testhooks - Browser launched successfully
+[INFO ] 2025-08-29 15:23:14.267 [main] Testhooks - Navigated to URL
+[INFO ] 2025-08-29 15:23:14.267 [main] Testhooks - Page is zoomed out
+[INFO ] 2025-08-29 15:23:18.170 [main] Signinpage - User enters valid email address
+[INFO ] 2025-08-29 15:23:18.359 [main] Testhooks - Passed scenario screenshot captured: To verify Add Employees one by one
+[INFO ] 2025-08-29 15:23:18.469 [main] Signinpage - User enters valid password
+[INFO ] 2025-08-29 15:23:18.645 [main] Testhooks - Passed scenario screenshot captured: To verify Add Employees one by one
+[INFO ] 2025-08-29 15:23:20.470 [main] Signinpage - User clicks on signin button
+[INFO ] 2025-08-29 15:23:20.666 [main] Testhooks - Passed scenario screenshot captured: To verify Add Employees one by one
+[INFO ] 2025-08-29 15:23:26.861 [main] Testhooks - Passed scenario screenshot captured: To verify Add Employees one by one
+[INFO ] 2025-08-29 15:23:32.676 [main] Testhooks - Passed scenario screenshot captured: To verify Add Employees one by one
+[INFO ] 2025-08-29 15:23:39.574 [main] Testhooks - Passed scenario screenshot captured: To verify Add Employees one by one
+[INFO ] 2025-08-29 15:23:45.687 [main] Testhooks - Passed scenario screenshot captured: To verify Add Employees one by one
+[INFO ] 2025-08-29 15:23:51.421 [main] Testhooks - Passed scenario screenshot captured: To verify Add Employees one by one
+[INFO ] 2025-08-29 15:23:58.241 [main] Testhooks - Passed scenario screenshot captured: To verify Add Employees one by one
+[INFO ] 2025-08-29 15:24:05.700 [main] Testhooks - Passed scenario screenshot captured: To verify Add Employees one by one
+[INFO ] 2025-08-29 15:24:11.964 [main] Testhooks - Passed scenario screenshot captured: To verify Add Employees one by one
+[INFO ] 2025-08-29 15:24:19.042 [main] Testhooks - Passed scenario screenshot captured: To verify Add Employees one by one
+[INFO ] 2025-08-29 15:24:27.954 [main] Testhooks - Passed scenario screenshot captured: To verify Add Employees one by one
+[INFO ] 2025-08-29 15:24:33.300 [main] Testhooks - Passed scenario screenshot captured: To verify Add Employees one by one
+[INFO ] 2025-08-29 15:24:33.449 [main] Testhooks - Passed scenario screenshot captured: To verify Add Employees one by one
+[INFO ] 2025-08-29 15:24:33.534 [main] Testhooks - Browser got closed
